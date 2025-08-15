@@ -12,3 +12,8 @@ While the bot is not a replacement for a real therapist, it can assist users by 
 Setup Instructions
 
 This bot has been specifically developed and tested to work with Python 3.10. As of now, it is not compatible with Python 3.12 due to some dependency conflicts. Therefore, it is recommended to use Python 3.10 to avoid issues.
+
+
+<img width="1245" height="594" alt="image" src="https://github.com/user-attachments/assets/b5f752d9-5bda-401e-b96f-fbdae288cb66" />
+<img width="1031" height="876" alt="image" src="https://github.com/user-attachments/assets/3b8ca056-a26d-4fcc-babc-ad61713609ed" />
+
